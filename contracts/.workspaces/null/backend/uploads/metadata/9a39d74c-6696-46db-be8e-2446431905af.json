@@ -1,0 +1,17 @@
+{
+  "name": "ithu oru art",
+  "description": "",
+  "image": "http://127.0.0.1:4000/uploads/media/9a39d74c-6696-46db-be8e-2446431905af.mp4",
+  "category": "Digital Art",
+  "mediaType": "video",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Digital Art"
+    },
+    {
+      "trait_type": "Media Type",
+      "value": "video"
+    }
+  ]
+}

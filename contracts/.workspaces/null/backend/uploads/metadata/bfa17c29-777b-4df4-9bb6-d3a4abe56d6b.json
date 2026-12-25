@@ -1,0 +1,17 @@
+{
+  "name": "kannu athu",
+  "description": "alkdjf",
+  "image": "http://127.0.0.1:4000/uploads/media/bfa17c29-777b-4df4-9bb6-d3a4abe56d6b.mp4",
+  "category": "Digital Art",
+  "mediaType": "video",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Digital Art"
+    },
+    {
+      "trait_type": "Media Type",
+      "value": "video"
+    }
+  ]
+}

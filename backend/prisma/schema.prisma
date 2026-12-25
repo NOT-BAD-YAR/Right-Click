@@ -1,0 +1,68 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Asset {
+  id              Int              @id @default(autoincrement())
+  tokenId         Int              @unique
+  contractAddress String
+  creator         String
+  currentOwner    String
+  tokenURI        String
+  name            String
+  description     String
+  category        String
+  mediaType       String
+  mediaUrl        String
+  royaltyBps      Int              @default(0)
+  mintedAt        DateTime         @default(now())
+  listings        Listing[]
+  auctions        Auction[]
+  history         OwnershipEvent[]
+}
+
+model Listing {
+  id        Int       @id @default(autoincrement())
+  listingId Int       @unique
+  tokenId   Int
+  asset     Asset     @relation(fields: [tokenId], references: [tokenId])
+  seller    String
+  priceWei  String
+  status    String    @default("ACTIVE") // ACTIVE, SOLD, CANCELED
+  createdAt DateTime  @default(now())
+  soldAt    DateTime?
+}
+
+model Auction {
+  id            Int       @id @default(autoincrement())
+  auctionId     Int       @unique
+  tokenId       Int
+  asset         Asset     @relation(fields: [tokenId], references: [tokenId])
+  seller        String
+  minPriceWei   String
+  highestBidder String?
+  highestBidWei String?
+  endTime       DateTime
+  settled       Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+}
+
+model OwnershipEvent {
+  id          Int      @id @default(autoincrement())
+  tokenId     Int
+  asset       Asset    @relation(fields: [tokenId], references: [tokenId])
+  eventType   String   // MINTED, LISTED, SOLD, CANCELED, AUCTION_CREATED, BID_PLACED, AUCTION_ENDED, TRANSFER
+  fromAddress String
+  toAddress   String
+  priceWei    String?
+  txHash      String
+  blockNumber Int
+  timestamp   DateTime @default(now())
+
+  @@unique([txHash, eventType, tokenId])
+}

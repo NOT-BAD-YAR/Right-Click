@@ -1,0 +1,17 @@
+{
+  "name": "My First Art",
+  "description": "Unique digital artwork",
+  "image": "http://127.0.0.1:4000/uploads/media/d58b4369-7fe0-4d7d-97c7-8a931a5961fc.png",
+  "category": "Digital Art",
+  "mediaType": "image",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Digital Art"
+    },
+    {
+      "trait_type": "Media Type",
+      "value": "image"
+    }
+  ]
+}

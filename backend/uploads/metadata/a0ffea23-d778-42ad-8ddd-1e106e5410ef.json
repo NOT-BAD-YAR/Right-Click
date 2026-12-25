@@ -1,0 +1,17 @@
+{
+  "name": "puthu kannu guys",
+  "description": "adf",
+  "image": "http://127.0.0.1:4000/uploads/media/a0ffea23-d778-42ad-8ddd-1e106e5410ef.mp4",
+  "category": "Digital Art",
+  "mediaType": "video",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Digital Art"
+    },
+    {
+      "trait_type": "Media Type",
+      "value": "video"
+    }
+  ]
+}

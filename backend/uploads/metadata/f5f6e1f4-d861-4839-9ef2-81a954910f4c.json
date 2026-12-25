@@ -1,0 +1,17 @@
+{
+  "name": "jai oda eye",
+  "description": "not for sale guys l.. dont buy this",
+  "image": "http://127.0.0.1:4000/uploads/media/f5f6e1f4-d861-4839-9ef2-81a954910f4c.mp4",
+  "category": "Digital Art",
+  "mediaType": "video",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Digital Art"
+    },
+    {
+      "trait_type": "Media Type",
+      "value": "video"
+    }
+  ]
+}

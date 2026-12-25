@@ -1,0 +1,17 @@
+{
+  "name": "jai eye",
+  "description": "leo jeay",
+  "image": "http://127.0.0.1:4000/uploads/media/3bb2b71d-d2f2-4ed9-bb8e-381e551e8626.mp4",
+  "category": "Videos",
+  "mediaType": "video",
+  "attributes": [
+    {
+      "trait_type": "Category",
+      "value": "Videos"
+    },
+    {
+      "trait_type": "Media Type",
+      "value": "video"
+    }
+  ]
+}
