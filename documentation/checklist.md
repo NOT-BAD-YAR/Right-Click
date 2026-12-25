@@ -60,4 +60,4 @@ This checklist tracks our overall progress across all phases of the NFT Marketpl
 - [x] Implement MetaMask `WalletContext` + auto-switch to Hardhat Local (`31337`)
 - [x] Implement dark-glass UI components (`Navbar`, `NFTCard`, `MediaRenderer`, `OwnershipTimeline`)
 - [x] Implement all 5 pages (`/`, `/explore`, `/create`, `/asset/[id]`, `/profile`)
-- [ ] Test end-to-end flow in browser (Upload -> AI Check -> Mint -> List -> Buy -> Resell -> History)
+- [x] Test end-to-end flow in browser (Upload -> AI Check -> Mint -> List -> Buy -> Resell -> History)

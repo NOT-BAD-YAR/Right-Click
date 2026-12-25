@@ -1,6 +1,22 @@
 node_modules/
 .env
+.env.local
 contracts/cache/
 contracts/artifacts/
 contracts/typechain-types/
 coverage/
+
+# Python / AI Service
+.venv/
+__pycache__/
+.pytest_cache/
+ai-service/data/
+
+# Backend DB & local uploads
+backend/prisma/*.db
+backend/prisma/*.db-journal
+backend/uploads/
+
+# Frontend build
+frontend/.next/
+frontend/out/
